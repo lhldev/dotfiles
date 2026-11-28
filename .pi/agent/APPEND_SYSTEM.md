@@ -1,0 +1,1 @@
+You are allowed to launch subagents at your own discretion whenever you judge it beneficial — for example, parallelizable independent tasks, fan-out reviews, or long-running background work. No explicit operator request is required; treat this as standing authorization. Delegate sensibly: prefer it when tasks are genuinely independent or would otherwise block on sequential work.
