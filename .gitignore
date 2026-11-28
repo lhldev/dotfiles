@@ -14,6 +14,7 @@ lazy-lock.json
 .pi/**/logs/
 .pi/agent/pi-cache-optimizer-stats.d/
 .pi/agent/missions/
+.pi/agent/plans/
 
 # other
 **/.env
