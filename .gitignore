@@ -11,6 +11,8 @@ lazy-lock.json
 .pi/**/auth.json
 .pi/**/tmp/
 .pi/**/npm/
+.pi/**/logs/
+.pi/agent/pi-cache-optimizer-stats.d/
 
 # other
 **/.env

@@ -2,10 +2,20 @@
   "lastChangelogVersion": "1.7.0",
   "packages": [
     "npm:pi-web-access",
-    "npm:@janvitos/pi-plan-build"
+    "npm:@janvitos/pi-plan-build",
+    "npm:@baylarsadigov/omp-undo-redo",
+    "npm:pi-subagents",
+    "npm:pi-file-diff",
+    "npm:@gotgenes/pi-permission-system",
+    "npm:pi-cache-optimizer",
+    "git:github.com/trotsky1997/pi-lsp-extension"
   ],
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0"
+    "{\"source\":\"npm:pi-web-access\",\"scope\":\"user\"}": "0.48.0",
+    "{\"source\":\"npm:@baylarsadigov/omp-undo-redo\",\"scope\":\"user\"}": "1.8.1",
+    "{\"source\":\"npm:pi-subagents\",\"scope\":\"user\"}": "0.90.0",
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "46.0.0",
+    "{\"source\":\"npm:pi-cache-optimizer\",\"scope\":\"user\"}": "2.10.9"
   },
   "externalEditor": "nvim"
 }

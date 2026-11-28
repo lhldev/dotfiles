@@ -5,7 +5,8 @@
       "baseUrl": "https://atominside.tail27a460.ts.net/v1",
       "api": "openai-completions",
       "compat": {
-        "supportsDeveloperRole": false
+        "supportsDeveloperRole": false,
+        "requiresToolResultName": true
       },
       "models": [
         {
