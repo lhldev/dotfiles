@@ -60,8 +60,8 @@
           "maxTokens": 65536
         },
         {
-          "id": "tokenhabour/deepseek-v4.1-flash",
-          "name": "DeepSeek V4.1 Flash (TokenHabour)",
+          "id": "tokenharbor/deepseek-v4.1-flash",
+          "name": "DeepSeek V4.1 Flash (TokenHarbor)",
           "reasoning": true,
           "input": ["text", "image"],
           "contextWindow": 1000000,

@@ -24,7 +24,7 @@
     "maxThinking": "xhigh",
     "agentOverrides": {
       "scout": {
-        "model": "omniroute/tokenhabour/deepseek-v4.1-flash",
+        "model": "omniroute/tokenharbor/deepseek-v4.1-flash",
         "thinking": "low"
       },
       "researcher": {
