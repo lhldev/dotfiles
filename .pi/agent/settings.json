@@ -17,5 +17,32 @@
     "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "46.0.0",
     "{\"source\":\"npm:pi-cache-optimizer\",\"scope\":\"user\"}": "2.10.9"
   },
-  "externalEditor": "nvim"
+  "externalEditor": "nvim",
+  "subagents": {
+    "defaultModel": "omniroute/vertex/gemini-4-hydrogen",
+    "defaultThinking": "medium",
+    "maxThinking": "xhigh",
+    "agentOverrides": {
+      "scout": {
+        "model": "omniroute/tokenhabour/deepseek-v4.1-flash",
+        "thinking": "low"
+      },
+      "researcher": {
+        "model": "omniroute/ilmucode/ilmu-glm-5.3-flash",
+        "thinking": "medium"
+      },
+      "worker": {
+        "model": "omniroute/vertex/gemini-4-argon",
+        "thinking": "high"
+      },
+      "reviewer": {
+        "model": "omniroute/ilmucode/ilmu-glm-5.3",
+        "thinking": "high"
+      },
+      "oracle": {
+        "model": "omniroute/vertex/gemini-4-argon",
+        "thinking": "high"
+      }
+    }
+  }
 }
