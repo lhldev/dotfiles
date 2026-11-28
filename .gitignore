@@ -1,1 +1,20 @@
 lazy-lock.json
+
+# pi
+.pi/**/sessions/
+.pi/**/*.receipts.json
+.pi/**/safety-guard-allow.json
+.pi/**/*.log
+.pi/**/pi-debug.log
+.pi/**/git/
+.pi/**/bin/
+.pi/**/auth.json
+.pi/**/tmp/
+.pi/**/npm/
+
+# other
+**/.env
+**/node_modules/
+**/.DS_Store
+**/*.swp
+**/*~
