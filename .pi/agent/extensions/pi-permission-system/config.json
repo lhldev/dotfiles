@@ -36,7 +36,8 @@
     "external_directory": {
       "*": "ask",
       "/tmp/*": "allow",
-      "~/.pi/agent/sessions/*/subagent-artifacts/*": "allow"
+      "~/.pi/agent/sessions/*/subagent-artifacts/*": "allow",
+      "~/.pi/agent/plans/*": "allow"
     }
   }
 }
