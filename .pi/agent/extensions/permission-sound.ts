@@ -43,7 +43,17 @@ function playPermissionChime(): void {
 }
 
 export default function(pi: ExtensionAPI) {
-  pi.events.on("permissions:ui_prompt", () => {
-    playPermissionChime();
+  // Any blocking UI prompt (question tool, permission prompt, plan_exit, etc.)
+  pi.on("ui_prompt_start", (_event, ctx) => {
+    if (ctx.hasUI) {
+      playPermissionChime();
+    }
+  });
+
+  // Agent finished all work and yielded back to the user
+  pi.on("agent_settled", (event, ctx) => {
+    if (ctx.hasUI && !event.aborted) {
+      playPermissionChime();
+    }
   });
 }
