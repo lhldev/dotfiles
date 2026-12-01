@@ -19,28 +19,28 @@
   },
   "externalEditor": "nvim",
   "subagents": {
-    "defaultModel": "omniroute/vertex/gemini-4-hydrogen",
+    "defaultModel": "bifrost/vertex/gemini-4-hydrogen",
     "defaultThinking": "medium",
     "maxThinking": "xhigh",
     "agentOverrides": {
       "scout": {
-        "model": "omniroute/tokenharbor/deepseek-v4.1-flash",
+        "model": "bifrost/tokenharbor/deepseek-v4.1-flash",
         "thinking": "low"
       },
       "researcher": {
-        "model": "omniroute/ilmucode/ilmu-glm-5.3-flash",
+        "model": "bifrost/ilmucode/ilmu-glm-5.3-flash",
         "thinking": "medium"
       },
       "worker": {
-        "model": "omniroute/vertex/gemini-4-argon",
+        "model": "bifrost/vertex/gemini-4-argon",
         "thinking": "high"
       },
       "reviewer": {
-        "model": "omniroute/ilmucode/ilmu-glm-5.3",
+        "model": "bifrost/ilmucode/ilmu-glm-5.3",
         "thinking": "high"
       },
       "oracle": {
-        "model": "omniroute/vertex/gemini-4-argon",
+        "model": "bifrost/vertex/gemini-4-argon",
         "thinking": "high"
       }
     }

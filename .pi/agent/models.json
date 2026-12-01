@@ -1,8 +1,8 @@
 {
   "$schema": "https://pi.dev/schemas/models.schema.json",
   "providers": {
-    "omniroute": {
-      "baseUrl": "https://atominside.tail27a460.ts.net/v1",
+    "bifrost": {
+      "baseUrl": "https://atominside.tail27a460.ts.net:8443/v1",
       "api": "openai-completions",
       "authHeader": true,
       "compat": {
@@ -10,21 +10,8 @@
       },
       "models": [
         {
-          "id": "main-combo",
-          "name": "OmniRoute Cheap Aggregate Combo",
-          "reasoning": true,
-          "input": ["text", "image"],
-          "contextWindow": 1000000,
-          "maxTokens": 65536
-        },
-        {
           "id": "vertex/gemini-4-hydrogen",
           "name": "Gemini 4 Hydrogen (Vertex)",
-          "api": "anthropic-messages",
-          "baseUrl": "https://atominside.tail27a460.ts.net",
-          "compat": {
-            "supportsTemperature": false
-          },
           "reasoning": true,
           "input": ["text", "image"],
           "contextWindow": 1000000,
@@ -33,11 +20,6 @@
         {
           "id": "vertex/gemini-4-argon",
           "name": "Gemini 4 Argon (Vertex)",
-          "api": "anthropic-messages",
-          "baseUrl": "https://atominside.tail27a460.ts.net",
-          "compat": {
-            "supportsTemperature": false
-          },
           "reasoning": true,
           "input": ["text", "image"],
           "contextWindow": 1000000,
