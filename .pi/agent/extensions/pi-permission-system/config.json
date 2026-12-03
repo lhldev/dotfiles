@@ -28,6 +28,7 @@
       "git clean -f*": "ask",
       "git branch -D *": "ask",
       "rm -rf *": "ask",
+      "rm -rf /tmp/*": "allow",
       "sudo *": "ask",
       "dd *": "ask",
       "mkfs*": "ask",
@@ -36,6 +37,7 @@
     },
     "external_directory": {
       "*": "ask",
+      "/tmp": "allow",
       "/tmp/*": "allow",
       "~/.pi/agent/sessions/*/subagent-artifacts/*": "allow",
       "~/.pi/agent/plans/*": "allow"
